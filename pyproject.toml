@@ -65,6 +65,7 @@ dev = [
     "pytest-cov",
     "pytest-asyncio",
     "pytest-xdist",
+    "pytest-codspeed",
     "pre-commit",
     "ruff",
     "mkdocs-include-markdown-plugin",
@@ -282,5 +283,6 @@ dev = [
     "datasets>=4.5.0",
     "pytest>=9.0.2",
     "pytest-asyncio>=1.3.0",
+    "pytest-codspeed>=5.0.4",
     "pytest-cov>=7.0.0",
 ]
