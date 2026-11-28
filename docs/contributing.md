@@ -28,4 +28,8 @@ Make sure to follow the dev setup instructions in [quickstart.md](quickstart.md)
 
 After that you can run `pytest` with `pytest -n auto` (this parallelizes the tests across all cores for speedup).
 
+Performance benchmarks live in `tests/benchmarks` and are tracked by [CodSpeed](https://app.codspeed.io/himudx0-prog/mini-swe-agent) on every pull request.
+They measure the agent's own work around each LM call (template rendering, action parsing, observation formatting, message preparation, trajectory serialization).
+Run them with `pytest tests/benchmarks --codspeed`, or with `codspeed run -m simulation -- pytest tests/benchmarks --codspeed` to get CPU simulation results.
+
 {% include-markdown "_footer.md" %}
