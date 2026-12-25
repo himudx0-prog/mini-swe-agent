@@ -10,6 +10,9 @@
       "pattern": "https://app.codspeed.io/.*"
     },
     {
+      "pattern": "https://join.slack.com/.*"
+    },
+    {
       "pattern": ".*localhost.*"
     },
     {
